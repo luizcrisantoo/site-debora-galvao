@@ -1,0 +1,9 @@
+/* Paleta da Dra. Débora: rosé e taupe do logo */
+:root {
+  --brand: #9a6f62; --brand-strong: #7d5549; --brand-deep: #5b3c33; --gold: #f1d2c4; --accent: #c99a86; --wine: #3a2620; --wine-deep: #281a16;
+  --bg-1: #fdf9f7; --bg-2: #f8efeb; --bg-3: #efe0d9; --bg-4: #7d5549; --bg-5: #6a4639; --bg-6: #5b3c33; --bg-7: #432c24;
+  --text: #2b211d; --text-muted: #5e4f49; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f0e2dc; --line: #efe3dd;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
